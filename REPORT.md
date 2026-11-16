@@ -1,6 +1,6 @@
 # Maintenance report
 
-Generated on 2026-11-09 with `oss-maint report`. Do not edit by hand. See [PROJECTS.md](PROJECTS.md) for what fails in each project.
+Generated on 2026-11-16 with `oss-maint report`. Do not edit by hand. See [PROJECTS.md](PROJECTS.md) for what fails in each project.
 
 ✅ passes · ❌ fails · ➖ not applicable · ⚠️ check error · yes/no or a value: result of an informational check. Click a symbol for details.
 
@@ -13,7 +13,7 @@ Values that checks compare projects against.
 - Supported Python versions, with EOL dates: 3.11 (2027-10-31), 3.12 (2028-10-31), 3.13 (2029-10-31), 3.14 (2030-10-31), 3.15 (2031-10-31)
 - Python versions of the latest PyPy release: 3.11, 3.12
 - End-of-life PyPy Python versions: 3.6, 3.7, 3.8, 3.9, 3.10
-- Minimum pre-commit hook versions, the newest releases at least 180 days old: ruff 0.15.12, zizmor 1.24.1
+- Minimum pre-commit hook versions, the newest releases at least 180 days old: ruff 0.15.13, zizmor 1.25.2
 - Latest sphinx-scrapy: 0.15.0
 
 ## Summary
@@ -23,15 +23,15 @@ Checks passing per group.
 | Project | [Python versions](#python-versions) | [Packaging](#packaging) | [Dependencies](#dependencies) | [Typing](#typing) | [Tests and coverage](#tests-and-coverage) | [Linting](#linting) | [Documentation](#documentation) | [Releases](#releases) | Failing | Commit |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | --- |
 | **Scrapy and its deps** | | | | | | | | | | |
-| [scrapy/scrapy](https://github.com/scrapy/scrapy) | [✅ 3/3](#python-versions) | [✅ 7/7](#packaging) | [❌ 1/2](#dependencies) | [❌ 3/4](#typing) | [✅ 6/6](#tests-and-coverage) | [❌ 12/14](#linting) | [❌ 9/10](#documentation) | [✅ 4/4](#releases) | [5](PROJECTS.md#scrapyscrapy) | [`1bc0473`](https://github.com/scrapy/scrapy/commit/1bc0473909e4e5a3d0b62710715b6383c5641765) |
-| [scrapy/cssselect](https://github.com/scrapy/cssselect) | [❌ 4/5](#python-versions) | [❌ 6/7](#packaging) | [➖](#dependencies) | [❌ 3/4](#typing) | [❌ 3/6](#tests-and-coverage) | [❌ 11/13](#linting) | [❌ 6/9](#documentation) | [✅ 4/4](#releases) | [11](PROJECTS.md#scrapycssselect) | [`2834f2c`](https://github.com/scrapy/cssselect/commit/2834f2cd0d1605e44e0aae6945cbed8ab1609f66) |
+| [scrapy/scrapy](https://github.com/scrapy/scrapy) | [✅ 3/3](#python-versions) | [✅ 7/7](#packaging) | [❌ 1/2](#dependencies) | [❌ 3/4](#typing) | [✅ 6/6](#tests-and-coverage) | [❌ 12/14](#linting) | [❌ 9/10](#documentation) | [✅ 4/4](#releases) | [5](PROJECTS.md#scrapyscrapy) | [`e63a574`](https://github.com/scrapy/scrapy/commit/e63a574c767d7a9438c21db158f605f1c44c6e6a) |
+| [scrapy/cssselect](https://github.com/scrapy/cssselect) | [❌ 4/5](#python-versions) | [❌ 6/7](#packaging) | [➖](#dependencies) | [❌ 3/4](#typing) | [❌ 3/6](#tests-and-coverage) | [❌ 11/13](#linting) | [❌ 6/9](#documentation) | [✅ 4/4](#releases) | [11](PROJECTS.md#scrapycssselect) | [`1730a48`](https://github.com/scrapy/cssselect/commit/1730a489cc4f0962ff42560c6fcb3a93b9c81ada) |
 | [scrapy/formerly](https://github.com/scrapy/formerly) | [✅ 5/5](#python-versions) | [✅ 7/7](#packaging) | [➖](#dependencies) | [✅ 4/4](#typing) | [❌ 5/6](#tests-and-coverage) | [✅ 11/11](#linting) | [❌ 3/5](#documentation) | [✅ 4/4](#releases) | [3](PROJECTS.md#scrapyformerly) | [`7d3d184`](https://github.com/scrapy/formerly/commit/7d3d184e2145ed8c67d2144744c3c96350733dc3) |
-| [scrapy/itemadapter](https://github.com/scrapy/itemadapter) | [❌ 4/5](#python-versions) | [✅ 7/7](#packaging) | [✅ 1/1](#dependencies) | [❌ 3/4](#typing) | [❌ 3/7](#tests-and-coverage) | [❌ 10/11](#linting) | [❌ 2/5](#documentation) | [❌ 3/4](#releases) | [11](PROJECTS.md#scrapyitemadapter) | [`9bab3af`](https://github.com/scrapy/itemadapter/commit/9bab3af2034d0e2cf309cce1315f464dab412be6) |
+| [scrapy/itemadapter](https://github.com/scrapy/itemadapter) | [❌ 4/5](#python-versions) | [✅ 7/7](#packaging) | [✅ 1/1](#dependencies) | [❌ 3/4](#typing) | [❌ 3/7](#tests-and-coverage) | [❌ 10/11](#linting) | [❌ 2/5](#documentation) | [✅ 4/4](#releases) | [10](PROJECTS.md#scrapyitemadapter) | [`4983811`](https://github.com/scrapy/itemadapter/commit/498381182d9ae85e3b9fc330ee2b5096e1375114) |
 | [scrapy/itemloaders](https://github.com/scrapy/itemloaders) | [❌ 4/5](#python-versions) | [✅ 7/7](#packaging) | [✅ 2/2](#dependencies) | [✅ 4/4](#typing) | [❌ 4/6](#tests-and-coverage) | [❌ 12/14](#linting) | [❌ 5/9](#documentation) | [❌ 2/4](#releases) | [11](PROJECTS.md#scrapyitemloaders) | [`2481aee`](https://github.com/scrapy/itemloaders/commit/2481aee65f978357afa8317c6ca84f32e07d2a32) |
-| [scrapy/parsel](https://github.com/scrapy/parsel) | [❌ 4/5](#python-versions) | [✅ 7/7](#packaging) | [✅ 2/2](#dependencies) | [✅ 4/4](#typing) | [❌ 5/6](#tests-and-coverage) | [❌ 12/14](#linting) | [❌ 7/11](#documentation) | [✅ 4/4](#releases) | [8](PROJECTS.md#scrapyparsel) | [`8a3f041`](https://github.com/scrapy/parsel/commit/8a3f0412868d65626364db66a84f32fda15776b2) |
+| [scrapy/parsel](https://github.com/scrapy/parsel) | [❌ 4/5](#python-versions) | [✅ 7/7](#packaging) | [✅ 2/2](#dependencies) | [✅ 4/4](#typing) | [✅ 6/6](#tests-and-coverage) | [❌ 12/14](#linting) | [❌ 7/11](#documentation) | [✅ 4/4](#releases) | [7](PROJECTS.md#scrapyparsel) | [`bb9f234`](https://github.com/scrapy/parsel/commit/bb9f23424601619d9905021ad2c93dcf09e4ae4b) |
 | [scrapy/protego](https://github.com/scrapy/protego) | [❌ 4/5](#python-versions) | [✅ 7/7](#packaging) | [➖](#dependencies) | [✅ 4/4](#typing) | [❌ 5/6](#tests-and-coverage) | [❌ 10/11](#linting) | [❌ 3/5](#documentation) | [✅ 4/4](#releases) | [5](PROJECTS.md#scrapyprotego) | [`d311dc9`](https://github.com/scrapy/protego/commit/d311dc9154767341aaf7661402cda3ddef9c2225) |
-| [scrapy/queuelib](https://github.com/scrapy/queuelib) | [❌ 3/5](#python-versions) | [❌ 6/7](#packaging) | [➖](#dependencies) | [❌ 3/4](#typing) | [❌ 4/6](#tests-and-coverage) | [❌ 10/11](#linting) | [❌ 3/5](#documentation) | [✅ 4/4](#releases) | [9](PROJECTS.md#scrapyqueuelib) | [`db508ea`](https://github.com/scrapy/queuelib/commit/db508ea50b12a2895b814450419e72175ca36d76) |
-| [scrapy/w3lib](https://github.com/scrapy/w3lib) | [✅ 3/3](#python-versions) | [✅ 7/7](#packaging) | [✅ 2/2](#dependencies) | [❌ 3/4](#typing) | [❌ 4/6](#tests-and-coverage) | [❌ 12/14](#linting) | [❌ 5/9](#documentation) | [✅ 4/4](#releases) | [9](PROJECTS.md#scrapyw3lib) | [`65b7cdf`](https://github.com/scrapy/w3lib/commit/65b7cdfa3bfaad7d4721e55216e1bf4bf940d5cf) |
+| [scrapy/queuelib](https://github.com/scrapy/queuelib) | [❌ 3/5](#python-versions) | [✅ 7/7](#packaging) | [➖](#dependencies) | [❌ 3/4](#typing) | [❌ 4/6](#tests-and-coverage) | [❌ 10/11](#linting) | [❌ 3/5](#documentation) | [✅ 4/4](#releases) | [8](PROJECTS.md#scrapyqueuelib) | [`c84ebd6`](https://github.com/scrapy/queuelib/commit/c84ebd6e6cdb12d7440edd280b3e68f757b27dd9) |
+| [scrapy/w3lib](https://github.com/scrapy/w3lib) | [✅ 3/3](#python-versions) | [✅ 7/7](#packaging) | [✅ 2/2](#dependencies) | [❌ 3/4](#typing) | [❌ 4/6](#tests-and-coverage) | [❌ 12/14](#linting) | [❌ 5/9](#documentation) | [✅ 4/4](#releases) | [9](PROJECTS.md#scrapyw3lib) | [`824ca5e`](https://github.com/scrapy/w3lib/commit/824ca5efaa6583d2d148f04ebfeea694f580dea7) |
 | [scrapy/xtractmime](https://github.com/scrapy/xtractmime) | [❌ 1/5](#python-versions) | [✅ 7/7](#packaging) | [➖](#dependencies) | [❌ 1/3](#typing) | [❌ 2/6](#tests-and-coverage) | [❌ 9/11](#linting) | [❌ 2/5](#documentation) | [✅ 4/4](#releases) | [15](PROJECTS.md#scrapyxtractmime) | [`9d50fcb`](https://github.com/scrapy/xtractmime/commit/9d50fcb0d7abd7a96f7dee746d9285faba4af6db) |
 | **Scrapy plugins** | | | | | | | | | | |
 | [scrapy-plugins/scrapy-download-handlers-incubator](https://github.com/scrapy-plugins/scrapy-download-handlers-incubator) | [✅ 3/3](#python-versions) | [✅ 7/7](#packaging) | [✅ 2/2](#dependencies) | [✅ 4/4](#typing) | [❌ 5/7](#tests-and-coverage) | [✅ 11/11](#linting) | [❌ 3/5](#documentation) | [✅ 4/4](#releases) | [4](PROJECTS.md#scrapy-pluginsscrapy-download-handlers-incubator) | [`ea6e097`](https://github.com/scrapy-plugins/scrapy-download-handlers-incubator/commit/ea6e097b7474d2a254adc778d4bf7c45d3b2d385) |
@@ -40,7 +40,7 @@ Checks passing per group.
 | [zytedata/duplicate-url-discarder](https://github.com/zytedata/duplicate-url-discarder) | [❌ 0/3](#python-versions) | [❌ 2/6](#packaging) | [✅ 2/2](#dependencies) | [❌ 2/4](#typing) | [❌ 2/7](#tests-and-coverage) | [❌ 3/8](#linting) | [❌ 2/4](#documentation) | [❌ 1/4](#releases) | [24](PROJECTS.md#zytedataduplicate-url-discarder) | [`8db08b3`](https://github.com/zytedata/duplicate-url-discarder/commit/8db08b3edf638f34ee6ad7393612f579b5bfb90f) |
 | [zytedata/duplicate-url-discarder-rules](https://github.com/zytedata/duplicate-url-discarder-rules) | [❌ 0/3](#python-versions) | [❌ 2/6](#packaging) | [➖](#dependencies) | [❌ 3/4](#typing) | [❌ 1/6](#tests-and-coverage) | [❌ 3/8](#linting) | [❌ 2/4](#documentation) | [❌ 1/4](#releases) | [23](PROJECTS.md#zytedataduplicate-url-discarder-rules) | [`7281048`](https://github.com/zytedata/duplicate-url-discarder-rules/commit/7281048b2cfa0538c0b355e8f91185f27367649d) |
 | **Scrapy tools** | | | | | | | | | | |
-| [scrapy/scrapy-lint](https://github.com/scrapy/scrapy-lint) | [❌ 0/3](#python-versions) | [❌ 6/7](#packaging) | [✅ 2/2](#dependencies) | [❌ 1/3](#typing) | [❌ 4/6](#tests-and-coverage) | [❌ 11/13](#linting) | [❌ 7/11](#documentation) | [❌ 3/4](#releases) | [15](PROJECTS.md#scrapyscrapy-lint) | [`a01c4e3`](https://github.com/scrapy/scrapy-lint/commit/a01c4e36ef1b4a08808edd19e9ea86ea74912763) |
+| [scrapy/scrapy-lint](https://github.com/scrapy/scrapy-lint) | [❌ 0/3](#python-versions) | [❌ 6/7](#packaging) | [✅ 2/2](#dependencies) | [❌ 1/3](#typing) | [❌ 4/6](#tests-and-coverage) | [❌ 11/13](#linting) | [❌ 7/11](#documentation) | [❌ 3/4](#releases) | [15](PROJECTS.md#scrapyscrapy-lint) | [`b0ec0d3`](https://github.com/scrapy/scrapy-lint/commit/b0ec0d3350a7961f26b3267e9c11e8554028bece) |
 | [scrapinghub/scrapyrt](https://github.com/scrapinghub/scrapyrt) | [❌ 0/3](#python-versions) | [✅ 7/7](#packaging) | [✅ 2/2](#dependencies) | [❌ 1/3](#typing) | [❌ 1/5](#tests-and-coverage) | [❌ 8/12](#linting) | [❌ 6/11](#documentation) | [❌ 2/4](#releases) | [20](PROJECTS.md#scrapinghubscrapyrt) | [`066cdaf`](https://github.com/scrapinghub/scrapyrt/commit/066cdafb9dc5e864f3e1dd19cb7fafec7fefb7fe) |
 | **Feed exporters** | | | | | | | | | | |
 | [scrapy-plugins/scrapy-feedexport-warc](https://github.com/scrapy-plugins/scrapy-feedexport-warc) | [❌ 0/3](#python-versions) | [❌ 2/6](#packaging) | [❌ 1/2](#dependencies) | [❌ 0/2](#typing) | [❌ 0/5](#tests-and-coverage) | [❌ 5/10](#linting) | [❌ 0/4](#documentation) | [❌ 1/4](#releases) | [27](PROJECTS.md#scrapy-pluginsscrapy-feedexport-warc) | [`ad7956f`](https://github.com/scrapy-plugins/scrapy-feedexport-warc/commit/ad7956f4825fa2c4671c1849a8ad7a4eb2cc34d1) |
@@ -53,9 +53,9 @@ Checks passing per group.
 | **scrapy-poet and its deps** | | | | | | | | | | |
 | [scrapinghub/scrapy-poet](https://github.com/scrapinghub/scrapy-poet) | [✅ 3/3](#python-versions) | [❌ 5/7](#packaging) | [✅ 2/2](#dependencies) | [❌ 3/4](#typing) | [❌ 3/7](#tests-and-coverage) | [❌ 9/12](#linting) | [⚠️ 10/11](#documentation) | [❌ 3/4](#releases) | [12](PROJECTS.md#scrapinghubscrapy-poet) | [`c54e48e`](https://github.com/scrapinghub/scrapy-poet/commit/c54e48e7c4332529436667cc79448509ab4beb61) |
 | [scrapinghub/andi](https://github.com/scrapinghub/andi) | [❌ 2/3](#python-versions) | [❌ 6/7](#packaging) | [➖](#dependencies) | [❌ 3/4](#typing) | [❌ 4/6](#tests-and-coverage) | [❌ 10/11](#linting) | [❌ 3/5](#documentation) | [✅ 4/4](#releases) | [8](PROJECTS.md#scrapinghubandi) | [`5b7f109`](https://github.com/scrapinghub/andi/commit/5b7f1094a5526a016477a3d1c3f7617909f3bbbf) |
-| [scrapinghub/web-poet](https://github.com/scrapinghub/web-poet) | [✅ 3/3](#python-versions) | [❌ 4/7](#packaging) | [✅ 2/2](#dependencies) | [❌ 2/4](#typing) | [❌ 2/6](#tests-and-coverage) | [❌ 11/13](#linting) | [❌ 8/11](#documentation) | [❌ 3/4](#releases) | [15](PROJECTS.md#scrapinghubweb-poet) | [`b5391e6`](https://github.com/scrapinghub/web-poet/commit/b5391e6bc6189e37b5d735b9aa99a5712fc3218d) |
-| [zytedata/url-matcher](https://github.com/zytedata/url-matcher) | [✅ 3/3](#python-versions) | [❌ 6/7](#packaging) | [✅ 2/2](#dependencies) | [✅ 4/4](#typing) | [❌ 4/6](#tests-and-coverage) | [❌ 12/13](#linting) | [❌ 7/11](#documentation) | [✅ 4/4](#releases) | [8](PROJECTS.md#zytedataurl-matcher) | [`8e1c510`](https://github.com/zytedata/url-matcher/commit/8e1c510a3389eb7da47d8e397adfd57373ba81ab) |
-| [scrapy/frostwork](https://github.com/scrapy/frostwork) | [❌ 2/3](#python-versions) | [✅ 4/4](#packaging) | [❌ 1/2](#dependencies) | [❌ 1/3](#typing) | [❌ 0/4](#tests-and-coverage) | [❌ 5/10](#linting) | [❌ 2/5](#documentation) | [✅ 4/4](#releases) | [16](PROJECTS.md#scrapyfrostwork) | [`cd7c7be`](https://github.com/scrapy/frostwork/commit/cd7c7be7a91f77879a5c0978e84905a0b47e165e) |
+| [scrapinghub/web-poet](https://github.com/scrapinghub/web-poet) | [✅ 3/3](#python-versions) | [❌ 4/7](#packaging) | [✅ 2/2](#dependencies) | [❌ 2/4](#typing) | [❌ 2/6](#tests-and-coverage) | [❌ 11/13](#linting) | [⚠️ 10/11](#documentation) | [❌ 3/4](#releases) | [13](PROJECTS.md#scrapinghubweb-poet) | [`edfa7e2`](https://github.com/scrapinghub/web-poet/commit/edfa7e297a946045f06e94c1dcc38934806ce7d3) |
+| [zytedata/url-matcher](https://github.com/zytedata/url-matcher) | [✅ 3/3](#python-versions) | [✅ 7/7](#packaging) | [✅ 2/2](#dependencies) | [✅ 4/4](#typing) | [❌ 4/6](#tests-and-coverage) | [❌ 12/13](#linting) | [❌ 7/11](#documentation) | [✅ 4/4](#releases) | [7](PROJECTS.md#zytedataurl-matcher) | [`ae343f9`](https://github.com/zytedata/url-matcher/commit/ae343f927772d88e0892b0af45d419f24f76193f) |
+| [scrapy/frostwork](https://github.com/scrapy/frostwork) | [❌ 2/3](#python-versions) | [✅ 4/4](#packaging) | [❌ 1/2](#dependencies) | [❌ 1/3](#typing) | [❌ 0/4](#tests-and-coverage) | [❌ 5/10](#linting) | [❌ 2/5](#documentation) | [✅ 4/4](#releases) | [16](PROJECTS.md#scrapyfrostwork) | [`63cd5fc`](https://github.com/scrapy/frostwork/commit/63cd5fcebddedb0bf71a95374a9f39d0a2b1a3d5) |
 | **Zyte API** | | | | | | | | | | |
 | [scrapy-plugins/scrapy-zyte-api](https://github.com/scrapy-plugins/scrapy-zyte-api) | [✅ 3/3](#python-versions) | [❌ 6/7](#packaging) | [✅ 2/2](#dependencies) | [❌ 2/4](#typing) | [❌ 5/7](#tests-and-coverage) | [❌ 12/13](#linting) | [❌ 7/11](#documentation) | [❌ 3/4](#releases) | [11](PROJECTS.md#scrapy-pluginsscrapy-zyte-api) | [`8fcb617`](https://github.com/scrapy-plugins/scrapy-zyte-api/commit/8fcb6177a0ccda18ce12f6e198ed7141ed2f2cdd) |
 | [zytedata/python-zyte-api](https://github.com/zytedata/python-zyte-api) | [✅ 3/3](#python-versions) | [❌ 5/7](#packaging) | [✅ 2/2](#dependencies) | [❌ 2/4](#typing) | [❌ 2/6](#tests-and-coverage) | [❌ 8/12](#linting) | [⚠️ 10/11](#documentation) | [❌ 3/4](#releases) | [14](PROJECTS.md#zytedatapython-zyte-api) | [`5ca09d3`](https://github.com/zytedata/python-zyte-api/commit/5ca09d3691312b0d51fba41e20f92a8426e51f49) |
@@ -63,9 +63,9 @@ Checks passing per group.
 | [zytedata/zyte-common-items](https://github.com/zytedata/zyte-common-items) | [✅ 3/3](#python-versions) | [❌ 6/7](#packaging) | [✅ 2/2](#dependencies) | [❌ 2/4](#typing) | [❌ 3/6](#tests-and-coverage) | [❌ 12/13](#linting) | [❌ 6/11](#documentation) | [✅ 4/4](#releases) | [12](PROJECTS.md#zytedatazyte-common-items) | [`fccd5d4`](https://github.com/zytedata/zyte-common-items/commit/fccd5d44cf037698c3742a4362cf492712878cf1) |
 | **Scrapy Cloud** | | | | | | | | | | |
 | [scrapinghub/python-scrapinghub](https://github.com/scrapinghub/python-scrapinghub) | [❌ 1/5](#python-versions) | [❌ 0/4](#packaging) | [❌ 0/1](#dependencies) | [❌ 0/2](#typing) | [❌ 1/6](#tests-and-coverage) | [❌ 1/10](#linting) | [⚠️ 10/11](#documentation) | [✅ 4/4](#releases) | [26](PROJECTS.md#scrapinghubpython-scrapinghub) | [`c60ab46`](https://github.com/scrapinghub/python-scrapinghub/commit/c60ab4620f67f302a5685e30674fdf41c281af39) |
-| [scrapinghub/shub](https://github.com/scrapinghub/shub) | [❌ 0/3](#python-versions) | [❌ 4/7](#packaging) | [❌ 1/2](#dependencies) | [❌ 0/2](#typing) | [❌ 1/6](#tests-and-coverage) | [❌ 6/12](#linting) | [❌ 10/11](#documentation) | [❌ 2/4](#releases) | [23](PROJECTS.md#scrapinghubshub) | [`a174e7e`](https://github.com/scrapinghub/shub/commit/a174e7ebc22cded1a1510bfc9cf572c5b79018cf) |
+| [scrapinghub/shub](https://github.com/scrapinghub/shub) | [❌ 0/3](#python-versions) | [❌ 4/7](#packaging) | [❌ 1/2](#dependencies) | [❌ 0/2](#typing) | [❌ 1/6](#tests-and-coverage) | [❌ 6/12](#linting) | [❌ 10/11](#documentation) | [❌ 2/4](#releases) | [23](PROJECTS.md#scrapinghubshub) | [`ef352ae`](https://github.com/scrapinghub/shub/commit/ef352aebcf7a2ab0338ccd9a82edf2e465d45f9e) |
 | [scrapinghub/scrapinghub-entrypoint-scrapy](https://github.com/scrapinghub/scrapinghub-entrypoint-scrapy) | [❌ 0/3](#python-versions) | [❌ 1/4](#packaging) | [❌ 0/1](#dependencies) | [❌ 0/2](#typing) | [❌ 1/7](#tests-and-coverage) | [❌ 0/5](#linting) | [❌ 2/5](#documentation) | [❌ 2/4](#releases) | [25](PROJECTS.md#scrapinghubscrapinghub-entrypoint-scrapy) | [`bf9632c`](https://github.com/scrapinghub/scrapinghub-entrypoint-scrapy/commit/bf9632c78355b545126363ce557106c1b9c3bb54) |
-| [scrapinghub/shub-workflow](https://github.com/scrapinghub/shub-workflow) | [❌ 0/2](#python-versions) | [❌ 0/4](#packaging) | [❌ 0/1](#dependencies) | [❌ 1/3](#typing) | [❌ 1/5](#tests-and-coverage) | [❌ 0/5](#linting) | [❌ 1/4](#documentation) | [❌ 0/4](#releases) | [25](PROJECTS.md#scrapinghubshub-workflow) | [`7d6bb9a`](https://github.com/scrapinghub/shub-workflow/commit/7d6bb9a2602b3f6e7a6f5060b8d1a0b104e3086e) |
+| [scrapinghub/shub-workflow](https://github.com/scrapinghub/shub-workflow) | [❌ 0/2](#python-versions) | [❌ 0/4](#packaging) | [❌ 0/1](#dependencies) | [❌ 1/3](#typing) | [❌ 1/5](#tests-and-coverage) | [❌ 0/5](#linting) | [❌ 1/4](#documentation) | [❌ 0/4](#releases) | [25](PROJECTS.md#scrapinghubshub-workflow) | [`a524fbd`](https://github.com/scrapinghub/shub-workflow/commit/a524fbd841b257fd0593efedb5904a4dffebfd92) |
 | [scrapinghub/scrapy-frontera](https://github.com/scrapinghub/scrapy-frontera) | [❌ 0/3](#python-versions) | [❌ 0/4](#packaging) | [✅ 1/1](#dependencies) | [❌ 0/2](#typing) | [❌ 1/7](#tests-and-coverage) | [❌ 4/10](#linting) | [❌ 3/5](#documentation) | [❌ 2/4](#releases) | [25](PROJECTS.md#scrapinghubscrapy-frontera) | [`56ea2e1`](https://github.com/scrapinghub/scrapy-frontera/commit/56ea2e1ef39a174eac61da2edcdb21d1f1ecf5e5) |
 | [scrapinghub/frontera](https://github.com/scrapinghub/frontera) | [❌ 0/2](#python-versions) | [❌ 0/4](#packaging) | [❌ 0/1](#dependencies) | [❌ 0/2](#typing) | [❌ 2/7](#tests-and-coverage) | [❌ 1/5](#linting) | [❌ 0/4](#documentation) | [❌ 1/4](#releases) | [25](PROJECTS.md#scrapinghubfrontera) | [`c94beae`](https://github.com/scrapinghub/frontera/commit/c94beae2f438492139d24759729d0201779ccf1c) |
 | [scrapinghub/hcf-backend](https://github.com/scrapinghub/hcf-backend) | [❌ 0/2](#python-versions) | [❌ 0/4](#packaging) | [✅ 1/1](#dependencies) | [❌ 0/2](#typing) | [❌ 1/6](#tests-and-coverage) | [❌ 4/10](#linting) | [❌ 2/5](#documentation) | [❌ 2/4](#releases) | [24](PROJECTS.md#scrapinghubhcf-backend) | [`bbdc50c`](https://github.com/scrapinghub/hcf-backend/commit/bbdc50cd1d250742234aacc2d5da10c4fe4d9508) |
@@ -74,7 +74,7 @@ Checks passing per group.
 | [zytedata/clear-html](https://github.com/zytedata/clear-html) | [❌ 0/3](#python-versions) | [✅ 7/7](#packaging) | [✅ 2/2](#dependencies) | [❌ 3/4](#typing) | [❌ 3/6](#tests-and-coverage) | [❌ 9/11](#linting) | [❌ 3/5](#documentation) | [✅ 4/4](#releases) | [11](PROJECTS.md#zytedataclear-html) | [`3744d13`](https://github.com/zytedata/clear-html/commit/3744d13f470ae2f146239f9ed4d72f1bbe25a78e) |
 | [zytedata/html-text](https://github.com/zytedata/html-text) | [✅ 3/3](#python-versions) | [❌ 6/7](#packaging) | [✅ 2/2](#dependencies) | [❌ 3/4](#typing) | [❌ 2/6](#tests-and-coverage) | [❌ 7/10](#linting) | [❌ 3/5](#documentation) | [❌ 2/4](#releases) | [13](PROJECTS.md#zytedatahtml-text) | [`0afbda2`](https://github.com/zytedata/html-text/commit/0afbda25e4a0b6295823a96dd3613bf8501ce363) |
 | [scrapinghub/price-parser](https://github.com/scrapinghub/price-parser) | [❌ 0/3](#python-versions) | [❌ 5/7](#packaging) | [❌ 1/2](#dependencies) | [❌ 3/4](#typing) | [❌ 2/6](#tests-and-coverage) | [❌ 8/12](#linting) | [❌ 3/5](#documentation) | [❌ 2/4](#releases) | [19](PROJECTS.md#scrapinghubprice-parser) | [`80bd24f`](https://github.com/scrapinghub/price-parser/commit/80bd24fd0daf79ea0917b0ee78eec8a8b4ce9d6d) |
-| [scrapinghub/dateparser](https://github.com/scrapinghub/dateparser) | [❌ 0/3](#python-versions) | [❌ 3/6](#packaging) | [✅ 2/2](#dependencies) | [❌ 2/3](#typing) | [❌ 2/6](#tests-and-coverage) | [❌ 8/14](#linting) | [❌ 5/9](#documentation) | [❌ 3/4](#releases) | [22](PROJECTS.md#scrapinghubdateparser) | [`90544c0`](https://github.com/scrapinghub/dateparser/commit/90544c0b0955e2c479e15cabecb8e7a1448b0476) |
+| [scrapinghub/dateparser](https://github.com/scrapinghub/dateparser) | [❌ 0/3](#python-versions) | [❌ 3/6](#packaging) | [✅ 2/2](#dependencies) | [❌ 2/3](#typing) | [❌ 2/6](#tests-and-coverage) | [❌ 8/14](#linting) | [❌ 5/9](#documentation) | [❌ 3/4](#releases) | [22](PROJECTS.md#scrapinghubdateparser) | [`1fdf5da`](https://github.com/scrapinghub/dateparser/commit/1fdf5da3bb96dead01d3ec2777218951a9d1a46b) |
 | [scrapinghub/extruct](https://github.com/scrapinghub/extruct) | [❌ 0/3](#python-versions) | [❌ 1/4](#packaging) | [❌ 0/1](#dependencies) | [❌ 1/3](#typing) | [❌ 2/6](#tests-and-coverage) | [❌ 3/8](#linting) | [❌ 2/4](#documentation) | [❌ 1/4](#releases) | [23](PROJECTS.md#scrapinghubextruct) | [`d24f541`](https://github.com/scrapinghub/extruct/commit/d24f5414fd32c874989492ebd04cb1deb6d7d04e) |
 | [scrapinghub/number-parser](https://github.com/scrapinghub/number-parser) | [❌ 0/2](#python-versions) | [❌ 0/4](#packaging) | [❌ 0/1](#dependencies) | [❌ 1/3](#typing) | [❌ 2/6](#tests-and-coverage) | [❌ 5/10](#linting) | [❌ 2/4](#documentation) | [❌ 0/4](#releases) | [24](PROJECTS.md#scrapinghubnumber-parser) | [`a126357`](https://github.com/scrapinghub/number-parser/commit/a1263578628a7743054879095e50532fba1cdb67) |
 | **Forms** | | | | | | | | | | |
@@ -95,7 +95,7 @@ Checks passing per group.
 | **Maintenance** | | | | | | | | | | |
 | [scrapy/sphinx-scrapy](https://github.com/scrapy/sphinx-scrapy) | [❌ 0/3](#python-versions) | [❌ 5/7](#packaging) | [❌ 0/2](#dependencies) | [❌ 2/3](#typing) | [❌ 0/4](#tests-and-coverage) | [❌ 9/11](#linting) | [❌ 3/5](#documentation) | [❌ 3/4](#releases) | [17](PROJECTS.md#scrapysphinx-scrapy) | [`a740c8e`](https://github.com/scrapy/sphinx-scrapy/commit/a740c8e0f53c96209f65fa5f444eb3a02ca7b94b) |
 | [scrapy/unattended-pr-guard](https://github.com/scrapy/unattended-pr-guard) | [➖](#python-versions) | [➖](#packaging) | [➖](#dependencies) | [➖](#typing) | [➖](#tests-and-coverage) | [❌ 7/9](#linting) | [❌ 2/4](#documentation) | [✅ 1/1](#releases) | [4](PROJECTS.md#scrapyunattended-pr-guard) | [`f15191e`](https://github.com/scrapy/unattended-pr-guard/commit/f15191eebabc3dc4421f8fd205660e9040ef504e) |
-| [zytedata/zyte-oss-maintenance](https://github.com/zytedata/zyte-oss-maintenance) | [❌ 1/2](#python-versions) | [✅ 4/4](#packaging) | [➖](#dependencies) | [✅ 1/1](#typing) | [❌ 0/4](#tests-and-coverage) | [✅ 11/11](#linting) | [❌ 0/2](#documentation) | [➖](#releases) | [7](PROJECTS.md#zytedatazyte-oss-maintenance) | [`d4d05af`](https://github.com/zytedata/zyte-oss-maintenance/commit/d4d05afd23e4a1771e4056941834d6a1d627af71) |
+| [zytedata/zyte-oss-maintenance](https://github.com/zytedata/zyte-oss-maintenance) | [❌ 1/2](#python-versions) | [✅ 4/4](#packaging) | [➖](#dependencies) | [✅ 1/1](#typing) | [❌ 0/4](#tests-and-coverage) | [✅ 11/11](#linting) | [❌ 0/2](#documentation) | [➖](#releases) | [7](PROJECTS.md#zytedatazyte-oss-maintenance) | [`12c17b8`](https://github.com/zytedata/zyte-oss-maintenance/commit/12c17b86b2f34449966581b2b8ef6c81e3a9411b) |
 
 ## Release candidates
 
@@ -144,8 +144,12 @@ Projects with commits since their latest release, oldest release first.
 - [scrapy/sphinx-scrapy](https://github.com/scrapy/sphinx-scrapy): 0.15.0 (2026-10-27)
 - [scrapy/itemadapter](https://github.com/scrapy/itemadapter): 0.14.0 (2026-10-29)
 - [scrapinghub/dateparser](https://github.com/scrapinghub/dateparser): 1.5.0 (2026-11-04)
+- [scrapy/w3lib](https://github.com/scrapy/w3lib): 2.6.0 (2026-11-05)
+- [scrapy/frostwork](https://github.com/scrapy/frostwork): 0.2.2 (2026-11-05)
 - [scrapy/scrapy](https://github.com/scrapy/scrapy): 2.20.0 (2026-11-06)
+- [scrapinghub/web-poet](https://github.com/scrapinghub/web-poet): 0.25.0 (2026-11-06)
 - [scrapy-plugins/scrapy-download-handlers-incubator](https://github.com/scrapy-plugins/scrapy-download-handlers-incubator): 0.7.1 (2026-11-07)
+- [scrapinghub/shub-workflow](https://github.com/scrapinghub/shub-workflow): 1.14.49 (2026-11-13)
 
 ## Python versions
 
@@ -413,11 +417,11 @@ End-of-life PyPy versions are not tested in CI.
 | Check | Statement | Results |
 | --- | --- | --- |
 | [`pyproject-metadata`](#pyproject-metadata) | Package metadata is in the [project] table of pyproject.toml, with no setup.py and no setuptools configuration in setup.cfg. | 43/60 passing |
-| [`no-legacy-config`](#no-legacy-config) | There are no legacy configuration files, e.g. .coveragerc, pytest.ini, .flake8 or requirements-dev.txt, and no tool configuration in setup.cfg or tox.ini. | 42/60 passing |
+| [`no-legacy-config`](#no-legacy-config) | There are no legacy configuration files, e.g. .coveragerc, pytest.ini, .flake8 or requirements-dev.txt, and no tool configuration in setup.cfg or tox.ini. | 43/60 passing |
 | [`license`](#license) | The license: the license field of package metadata, or else the license classifiers. | BSD-3-Clause (23), BSD License (13), Apache-2.0 (11), MIT License (4), no (4), MIT (3), Apache Software License (2) |
 | [`pep639-license`](#pep639-license) | The license is declared as an SPDX expression (PEP 639), without license classifiers. | 31/45 passing |
 | [`hatchling`](#hatchling) | The build backend is hatchling. | 34/59 passing |
-| [`sdist-contents`](#sdist-contents) | The sdist includes only listed files, which include the tests, the docs and the tox configuration. | 27/33 passing |
+| [`sdist-contents`](#sdist-contents) | The sdist includes only listed files, which include the tests, the docs and the tox configuration. | 28/33 passing |
 | [`project-urls`](#project-urls) | [project.urls] links to the source, the issue tracker, the changelog and, if there are Sphinx docs, the documentation, with labels that PyPI recognizes. | 22/44 passing |
 | [`twine-check`](#twine-check) | `twine check` validates the built distributions in tox. | 35/58 passing |
 
@@ -431,7 +435,7 @@ End-of-life PyPy versions are not tested in CI.
 | [scrapy/itemloaders](https://github.com/scrapy/itemloaders) | ✅ | ✅ | BSD-3-Clause | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [scrapy/parsel](https://github.com/scrapy/parsel) | ✅ | ✅ | BSD-3-Clause | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [scrapy/protego](https://github.com/scrapy/protego) | ✅ | ✅ | BSD-3-Clause | ✅ | ✅ | ✅ | ✅ | ✅ |
-| [scrapy/queuelib](https://github.com/scrapy/queuelib) | ✅ | ✅ | BSD-3-Clause | ✅ | ✅ | [❌](#sdist-contents) | ✅ | ✅ |
+| [scrapy/queuelib](https://github.com/scrapy/queuelib) | ✅ | ✅ | BSD-3-Clause | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [scrapy/w3lib](https://github.com/scrapy/w3lib) | ✅ | ✅ | BSD-3-Clause | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [scrapy/xtractmime](https://github.com/scrapy/xtractmime) | ✅ | ✅ | BSD-3-Clause | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **Scrapy plugins** | | | | | | | | |
@@ -455,7 +459,7 @@ End-of-life PyPy versions are not tested in CI.
 | [scrapinghub/scrapy-poet](https://github.com/scrapinghub/scrapy-poet) | ✅ | [❌](#no-legacy-config) | BSD-3-Clause | [❌](#pep639-license) | ✅ | ✅ | ✅ | ✅ |
 | [scrapinghub/andi](https://github.com/scrapinghub/andi) | ✅ | ✅ | Apache-2.0 | ✅ | ✅ | ✅ | [❌](#project-urls) | ✅ |
 | [scrapinghub/web-poet](https://github.com/scrapinghub/web-poet) | ✅ | [❌](#no-legacy-config) | BSD-3-Clause | [❌](#pep639-license) | ✅ | ✅ | [❌](#project-urls) | ✅ |
-| [zytedata/url-matcher](https://github.com/zytedata/url-matcher) | ✅ | [❌](#no-legacy-config) | Apache-2.0 | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [zytedata/url-matcher](https://github.com/zytedata/url-matcher) | ✅ | ✅ | Apache-2.0 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [scrapy/frostwork](https://github.com/scrapy/frostwork) | ✅ | ✅ | Apache-2.0 | ✅ | [➖](#hatchling) | [➖](#sdist-contents) | ✅ | [➖](#twine-check) |
 | **Zyte API** | | | | | | | | |
 | [scrapy-plugins/scrapy-zyte-api](https://github.com/scrapy-plugins/scrapy-zyte-api) | ✅ | ✅ | BSD-3-Clause | ✅ | ✅ | ✅ | [❌](#project-urls) | ✅ |
@@ -531,7 +535,6 @@ There are no legacy configuration files, e.g. .coveragerc, pytest.ini, .flake8 o
 - ❌ [zytedata/duplicate-url-discarder-rules](https://github.com/zytedata/duplicate-url-discarder-rules): tool sections in setup.cfg: [flake8]
 - ❌ [scrapinghub/scrapy-poet](https://github.com/scrapinghub/scrapy-poet): legacy files: requirements-dev.txt
 - ❌ [scrapinghub/web-poet](https://github.com/scrapinghub/web-poet): legacy files: requirements-dev.txt
-- ❌ [zytedata/url-matcher](https://github.com/zytedata/url-matcher): legacy files: requirements-dev.txt
 - ❌ [scrapy-plugins/scrapy-zyte-smartproxy](https://github.com/scrapy-plugins/scrapy-zyte-smartproxy): legacy files: .bandit.yml, .flake8, .isort.cfg; tool sections in setup.cfg: [mypy], [mypy-pytest.*], [mypy-scrapy.*], [mypy-twisted.*], [mypy-w3lib.*]
 - ❌ [zytedata/zyte-common-items](https://github.com/zytedata/zyte-common-items): legacy files: requirements-dev.txt
 - ❌ [scrapinghub/python-scrapinghub](https://github.com/scrapinghub/python-scrapinghub): legacy files: pytest.ini
@@ -613,7 +616,6 @@ The build backend is hatchling.
 
 The sdist includes only listed files, which include the tests, the docs and the tox configuration.
 
-- ❌ [scrapy/queuelib](https://github.com/scrapy/queuelib): not included: tox.ini
 - ❌ [zytedata/agent-exam](https://github.com/zytedata/agent-exam): no include in [tool.hatch.build.targets.sdist]
 - ❌ [zytedata/claude-measure-usage](https://github.com/zytedata/claude-measure-usage): not included: docs, tox.ini
 - ❌ [zytedata/harness-run](https://github.com/zytedata/harness-run): no include in [tool.hatch.build.targets.sdist]
@@ -1049,7 +1051,7 @@ mypy runs in strict mode: strict = true in its config, or --strict.
 | [`codecov-auth`](#codecov-auth) | Codecov uploads use OIDC (use_oidc: true, with id-token: write permission) in scrapinghub, where tokenless uploads are not allowed, and are tokenless elsewhere. | 17/42 passing |
 | [`codecov-status`](#codecov-status) | The Codecov config disables the patch status and sets a 100% target for the project status. | 8/45 passing |
 | [`branch-coverage`](#branch-coverage) | Branch coverage is enabled. | 32/60 passing |
-| [`warnings-as-errors`](#warnings-as-errors) | pytest turns warnings into errors: "error" in filterwarnings, or -W error. | 9/60 passing |
+| [`warnings-as-errors`](#warnings-as-errors) | pytest turns warnings into errors: "error" in filterwarnings, or -W error. | 10/60 passing |
 | [`scrapy-master`](#scrapy-master) | CI tests against Scrapy installed from its master branch. | 2/21 passing |
 
 | Project | [codecov](#codecov) | [codecov-test-results](#codecov-test-results) | [codecov-auth](#codecov-auth) | [codecov-status](#codecov-status) | [branch-coverage](#branch-coverage) | [warnings-as-errors](#warnings-as-errors) | [scrapy-master](#scrapy-master) |
@@ -1060,7 +1062,7 @@ mypy runs in strict mode: strict = true in its config, or --strict.
 | [scrapy/formerly](https://github.com/scrapy/formerly) | ✅ | ✅ | ✅ | [❌](#codecov-status) | ✅ | ✅ | [➖](#scrapy-master) |
 | [scrapy/itemadapter](https://github.com/scrapy/itemadapter) | ✅ | [❌](#codecov-test-results) | ✅ | [❌](#codecov-status) | ✅ | [❌](#warnings-as-errors) | [❌](#scrapy-master) |
 | [scrapy/itemloaders](https://github.com/scrapy/itemloaders) | ✅ | [❌](#codecov-test-results) | ✅ | ✅ | ✅ | [❌](#warnings-as-errors) | [➖](#scrapy-master) |
-| [scrapy/parsel](https://github.com/scrapy/parsel) | ✅ | ✅ | ✅ | ✅ | ✅ | [❌](#warnings-as-errors) | [➖](#scrapy-master) |
+| [scrapy/parsel](https://github.com/scrapy/parsel) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | [➖](#scrapy-master) |
 | [scrapy/protego](https://github.com/scrapy/protego) | ✅ | ✅ | ✅ | ✅ | ✅ | [❌](#warnings-as-errors) | [➖](#scrapy-master) |
 | [scrapy/queuelib](https://github.com/scrapy/queuelib) | ✅ | ✅ | ✅ | [❌](#codecov-status) | ✅ | [❌](#warnings-as-errors) | [➖](#scrapy-master) |
 | [scrapy/w3lib](https://github.com/scrapy/w3lib) | ✅ | [❌](#codecov-test-results) | ✅ | ✅ | ✅ | [❌](#warnings-as-errors) | [➖](#scrapy-master) |
@@ -1322,7 +1324,6 @@ pytest turns warnings into errors: "error" in filterwarnings, or -W error.
 - ❌ [scrapy/cssselect](https://github.com/scrapy/cssselect): no "error" in pytest filterwarnings, and no -W error
 - ❌ [scrapy/itemadapter](https://github.com/scrapy/itemadapter): no "error" in pytest filterwarnings, and no -W error
 - ❌ [scrapy/itemloaders](https://github.com/scrapy/itemloaders): no "error" in pytest filterwarnings, and no -W error
-- ❌ [scrapy/parsel](https://github.com/scrapy/parsel): no "error" in pytest filterwarnings, and no -W error
 - ❌ [scrapy/protego](https://github.com/scrapy/protego): no "error" in pytest filterwarnings, and no -W error
 - ❌ [scrapy/queuelib](https://github.com/scrapy/queuelib): no "error" in pytest filterwarnings, and no -W error
 - ❌ [scrapy/w3lib](https://github.com/scrapy/w3lib): no "error" in pytest filterwarnings, and no -W error
@@ -1598,15 +1599,15 @@ The hooks of https://github.com/pre-commit/pre-commit-hooks are used.
 
 The ruff and zizmor pre-commit hooks are updated within 180 days of a new release.
 
-- ❌ [scrapinghub/scrapyrt](https://github.com/scrapinghub/scrapyrt): outdated: ruff v0.12.5 (0.15.12 or later expected)
-- ❌ [scrapy-plugins/scrapy-feedexport-warc](https://github.com/scrapy-plugins/scrapy-feedexport-warc): outdated: ruff v0.8.4 (0.15.12 or later expected)
-- ❌ [scrapy-plugins/scrapy-feedexporter-sftp](https://github.com/scrapy-plugins/scrapy-feedexporter-sftp): outdated: ruff v0.9.3 (0.15.12 or later expected)
-- ❌ [scrapinghub/scrapy-poet](https://github.com/scrapinghub/scrapy-poet): outdated: ruff v0.15.6 (0.15.12 or later expected)
-- ❌ [scrapinghub/scrapy-frontera](https://github.com/scrapinghub/scrapy-frontera): outdated: ruff v0.9.4 (0.15.12 or later expected)
-- ❌ [scrapinghub/hcf-backend](https://github.com/scrapinghub/hcf-backend): outdated: ruff v0.11.12 (0.15.12 or later expected)
-- ❌ [scrapinghub/price-parser](https://github.com/scrapinghub/price-parser): outdated: ruff v0.13.2 (0.15.12 or later expected)
-- ❌ [scrapy/sphinx-llm-friendly](https://github.com/scrapy/sphinx-llm-friendly): outdated: ruff v0.11.13 (0.15.12 or later expected)
-- ❌ [scrapy/sphinx-scrapy](https://github.com/scrapy/sphinx-scrapy): outdated: ruff v0.11.13 (0.15.12 or later expected)
+- ❌ [scrapinghub/scrapyrt](https://github.com/scrapinghub/scrapyrt): outdated: ruff v0.12.5 (0.15.13 or later expected)
+- ❌ [scrapy-plugins/scrapy-feedexport-warc](https://github.com/scrapy-plugins/scrapy-feedexport-warc): outdated: ruff v0.8.4 (0.15.13 or later expected)
+- ❌ [scrapy-plugins/scrapy-feedexporter-sftp](https://github.com/scrapy-plugins/scrapy-feedexporter-sftp): outdated: ruff v0.9.3 (0.15.13 or later expected)
+- ❌ [scrapinghub/scrapy-poet](https://github.com/scrapinghub/scrapy-poet): outdated: ruff v0.15.6 (0.15.13 or later expected)
+- ❌ [scrapinghub/scrapy-frontera](https://github.com/scrapinghub/scrapy-frontera): outdated: ruff v0.9.4 (0.15.13 or later expected)
+- ❌ [scrapinghub/hcf-backend](https://github.com/scrapinghub/hcf-backend): outdated: ruff v0.11.12 (0.15.13 or later expected)
+- ❌ [scrapinghub/price-parser](https://github.com/scrapinghub/price-parser): outdated: ruff v0.13.2 (0.15.13 or later expected)
+- ❌ [scrapy/sphinx-llm-friendly](https://github.com/scrapy/sphinx-llm-friendly): outdated: ruff v0.11.13 (0.15.13 or later expected)
+- ❌ [scrapy/sphinx-scrapy](https://github.com/scrapy/sphinx-scrapy): outdated: ruff v0.11.13 (0.15.13 or later expected)
 - ➖ No checked hooks. [zytedata/duplicate-url-discarder](https://github.com/zytedata/duplicate-url-discarder), [zytedata/duplicate-url-discarder-rules](https://github.com/zytedata/duplicate-url-discarder-rules), [scrapy-plugins/scrapy-zyte-smartproxy](https://github.com/scrapy-plugins/scrapy-zyte-smartproxy), [scrapinghub/python-scrapinghub](https://github.com/scrapinghub/python-scrapinghub), [scrapinghub/extruct](https://github.com/scrapinghub/extruct), [scrapinghub/Formasaurus](https://github.com/scrapinghub/Formasaurus), [scrapinghub/sklearn-crfsuite](https://github.com/scrapinghub/sklearn-crfsuite)
 - ➖ No .pre-commit-config.yaml. [scrapy-plugins/scrapy-feedexporter-azure-storage](https://github.com/scrapy-plugins/scrapy-feedexporter-azure-storage), [scrapy-plugins/scrapy-feedexporter-dropbox](https://github.com/scrapy-plugins/scrapy-feedexporter-dropbox), [scrapy-plugins/scrapy-feedexporter-google-sheets](https://github.com/scrapy-plugins/scrapy-feedexporter-google-sheets), [scrapinghub/scrapinghub-entrypoint-scrapy](https://github.com/scrapinghub/scrapinghub-entrypoint-scrapy), [scrapinghub/shub-workflow](https://github.com/scrapinghub/shub-workflow), [scrapinghub/frontera](https://github.com/scrapinghub/frontera), [scrapinghub/python-crfsuite](https://github.com/scrapinghub/python-crfsuite), [scrapy-plugins/zyte-spidermon](https://github.com/scrapy-plugins/zyte-spidermon), [scrapy/scrapy-agent-plugin](https://github.com/scrapy/scrapy-agent-plugin), [zytedata/harness-run](https://github.com/zytedata/harness-run)
 
@@ -1803,10 +1804,10 @@ The docs are linted with sphinx-lint.
 | [`sphinx-docs`](#sphinx-docs) | The documentation is a Sphinx project in docs/, written in reStructuredText. | 26/59 passing |
 | [`readme-rst`](#readme-rst) | The README is in reStructuredText, as README.rst. | 43/62 passing |
 | [`no-wiki`](#no-wiki) | The GitHub wiki has no pages. | 0/62 passing |
-| [`no-docs-requirements`](#no-docs-requirements) | Sphinx docs requirements other than sphinx-scrapy are in a docs dependency group, not in docs/requirements.in or docs/requirements.txt. | 6/26 passing |
+| [`no-docs-requirements`](#no-docs-requirements) | Sphinx docs requirements other than sphinx-scrapy are in a docs dependency group, not in docs/requirements.in or docs/requirements.txt. | 7/26 passing |
 | [`sphinx-scrapy`](#sphinx-scrapy) | Sphinx docs use sphinx-scrapy. | 15/26 passing |
 | [`sphinx-scrapy-pins`](#sphinx-scrapy-pins) | sphinx-scrapy is pinned to the same version in the tox requires and the pre-commit hook rev. | 12/15 passing |
-| [`sphinx-scrapy-latest`](#sphinx-scrapy-latest) | sphinx-scrapy is pinned to its latest release. | 5/15 passing |
+| [`sphinx-scrapy-latest`](#sphinx-scrapy-latest) | sphinx-scrapy is pinned to its latest release. | 6/15 passing |
 | [`readthedocs`](#readthedocs) | Sphinx docs are built on Read the Docs (.readthedocs.yml), and the README links to them. | 23/26 passing |
 | [`docs-stable-links`](#docs-stable-links) | Links to the docs in the README and in [project.urls] that name a version use stable, which is built from the latest release. | 12/25 passing |
 | [`changelog`](#changelog) | There is a changelog, e.g. CHANGES.rst, CHANGELOG.md, NEWS or docs/news.rst. | 55/61 passing |
@@ -1845,7 +1846,7 @@ The docs are linted with sphinx-lint.
 | **scrapy-poet and its deps** | | | | | | | | | | | |
 | [scrapinghub/scrapy-poet](https://github.com/scrapinghub/scrapy-poet) | ✅ | ✅ | [⚠️](#no-wiki) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [scrapinghub/andi](https://github.com/scrapinghub/andi) | [❌](#sphinx-docs) | ✅ | [❌](#no-wiki) | [➖](#no-docs-requirements) | [➖](#sphinx-scrapy) | [➖](#sphinx-scrapy-pins) | [➖](#sphinx-scrapy-latest) | [➖](#readthedocs) | [➖](#docs-stable-links) | ✅ | ✅ |
-| [scrapinghub/web-poet](https://github.com/scrapinghub/web-poet) | ✅ | ✅ | [⚠️](#no-wiki) | [❌](#no-docs-requirements) | ✅ | ✅ | [❌](#sphinx-scrapy-latest) | ✅ | ✅ | ✅ | ✅ |
+| [scrapinghub/web-poet](https://github.com/scrapinghub/web-poet) | ✅ | ✅ | [⚠️](#no-wiki) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [zytedata/url-matcher](https://github.com/zytedata/url-matcher) | ✅ | ✅ | [⚠️](#no-wiki) | [❌](#no-docs-requirements) | ✅ | ✅ | [❌](#sphinx-scrapy-latest) | ✅ | ✅ | ✅ | [❌](#changelog-date) |
 | [scrapy/frostwork](https://github.com/scrapy/frostwork) | [❌](#sphinx-docs) | [❌](#readme-rst) | [⚠️](#no-wiki) | [➖](#no-docs-requirements) | [➖](#sphinx-scrapy) | [➖](#sphinx-scrapy-pins) | [➖](#sphinx-scrapy-latest) | [➖](#readthedocs) | [➖](#docs-stable-links) | ✅ | ✅ |
 | **Zyte API** | | | | | | | | | | | |
@@ -1909,7 +1910,7 @@ The documentation is a Sphinx project in docs/, written in reStructuredText.
 - ❌ [scrapy-plugins/scrapy-feedexporter-onedrive](https://github.com/scrapy-plugins/scrapy-feedexporter-onedrive): no docs/conf.py
 - ❌ [scrapy-plugins/scrapy-feedexporter-sftp](https://github.com/scrapy-plugins/scrapy-feedexporter-sftp): no docs/conf.py
 - ❌ [scrapinghub/andi](https://github.com/scrapinghub/andi): no docs/conf.py
-- ❌ [scrapy/frostwork](https://github.com/scrapy/frostwork): no docs/conf.py; Markdown files: docs/BENCHMARKS.md, docs/COMPATIBILITY.md, docs/DESIGN.md, docs/MIGRATION.md, docs/PYTHON.md, docs/RELEASING.md, docs/SUPPORT_SNAPSHOT.md, docs/TESTING.md, docs/WEBPOET_SURFACE.md
+- ❌ [scrapy/frostwork](https://github.com/scrapy/frostwork): no docs/conf.py; Markdown files: docs/BENCHMARKS.md, docs/BROWSER_MODE.md, docs/COMPATIBILITY.md, docs/DESIGN.md, docs/MIGRATION.md, docs/PYTHON.md, docs/RELEASING.md, docs/SUPPORT_SNAPSHOT.md, docs/TESTING.md, docs/WEBPOET_SURFACE.md
 - ❌ [scrapinghub/scrapinghub-entrypoint-scrapy](https://github.com/scrapinghub/scrapinghub-entrypoint-scrapy): no docs/conf.py
 - ❌ [scrapinghub/shub-workflow](https://github.com/scrapinghub/shub-workflow): no docs/conf.py
 - ❌ [scrapinghub/scrapy-frontera](https://github.com/scrapinghub/scrapy-frontera): no docs/conf.py
@@ -2033,7 +2034,6 @@ Sphinx docs requirements other than sphinx-scrapy are in a docs dependency group
 - ❌ [scrapy-plugins/scrapy-spider-metadata](https://github.com/scrapy-plugins/scrapy-spider-metadata): found docs/requirements.in, docs/requirements.txt
 - ❌ [scrapy/scrapy-lint](https://github.com/scrapy/scrapy-lint): found docs/requirements.txt
 - ❌ [scrapinghub/scrapyrt](https://github.com/scrapinghub/scrapyrt): found docs/requirements.txt
-- ❌ [scrapinghub/web-poet](https://github.com/scrapinghub/web-poet): found docs/requirements.in, docs/requirements.txt
 - ❌ [zytedata/url-matcher](https://github.com/zytedata/url-matcher): found docs/requirements.in, docs/requirements.txt
 - ❌ [scrapy-plugins/scrapy-zyte-api](https://github.com/scrapy-plugins/scrapy-zyte-api): found docs/requirements.in, docs/requirements.txt
 - ❌ [scrapy-plugins/scrapy-zyte-smartproxy](https://github.com/scrapy-plugins/scrapy-zyte-smartproxy): found docs/requirements.txt
@@ -2082,7 +2082,6 @@ sphinx-scrapy is pinned to its latest release.
 - ❌ [scrapy-plugins/scrapy-spider-metadata](https://github.com/scrapy-plugins/scrapy-spider-metadata): pinned to 0.13.0, latest is 0.15.0
 - ❌ [scrapy/scrapy-lint](https://github.com/scrapy/scrapy-lint): not pinned
 - ❌ [scrapinghub/scrapyrt](https://github.com/scrapinghub/scrapyrt): not pinned
-- ❌ [scrapinghub/web-poet](https://github.com/scrapinghub/web-poet): pinned to 0.8.12, latest is 0.15.0
 - ❌ [zytedata/url-matcher](https://github.com/zytedata/url-matcher): pinned to 0.13.0, latest is 0.15.0
 - ❌ [scrapy-plugins/scrapy-zyte-api](https://github.com/scrapy-plugins/scrapy-zyte-api): pinned to 0.8.12, latest is 0.15.0
 - ❌ [zytedata/zyte-common-items](https://github.com/zytedata/zyte-common-items): not pinned
@@ -2144,11 +2143,11 @@ bump-my-version replaces (unreleased) in the changelog with the release date.
 
 | Check | Statement | Results |
 | --- | --- | --- |
-| [`latest-release`](#latest-release) | The latest release on PyPI, with its date. | no (5), 0.1.0 (2026-10-21) (2), 2.20.0 (2026-11-06) (1), 1.6.0 (2026-10-09) (1), 0.1.0 (2026-08-05) (1), 0.14.0 (2026-10-29) (1), 1.5.0 (2026-09-29) (1), 1.12.1 (2026-09-28) (1), 0.7.0 (2026-09-21) (1), 1.10.0 (2026-08-24) (1), 2.6.0 (2026-11-05) (1), 0.2.1 (2024-01-16) (1), 0.7.1 (2026-11-07) (1), 0.0.48 (2026-07-10) (1), 0.2.0 (2024-09-26) (1), 0.3.0 (2024-12-30) (1), 2024.11.5 (2024-11-05) (1), 0.1.1 (2026-01-27) (1), 0.18.1 (2026-06-29) (1), 1.1.0 (2025-02-12) (1), 0.28.0 (2026-11-06) (1), 0.9.0 (2026-09-17) (1), 0.25.0 (2026-11-06) (1), 0.6.0 (2025-02-14) (1), 0.2.2 (2026-11-05) (1), 0.37.0 (2026-11-06) (1), 0.11.0 (2026-07-23) (1), 2.4.1 (2025-03-24) (1), 0.31.0 (2026-10-16) (1), 2.9.0 (2026-08-12) (1), 2.18.1 (2026-07-08) (1), 0.18.1 (2026-01-28) (1), 1.14.48.1 (2026-11-06) (1), 0.3.0 (2025-06-06) (1), 0.8.1 (2019-04-05) (1), 0.6.1 (2025-10-31) (1), 0.6.0 (2025-10-24) (1), 0.5.0 (2025-10-24) (1), 0.7.1 (2025-10-06) (1), 0.5.1 (2026-03-19) (1), 1.5.0 (2026-11-04) (1), 0.18.0 (2024-11-08) (1), 0.3.2 (2023-03-28) (1), 0.2.0 (2024-07-15) (1), 0.10.0 (2024-11-07) (1), 0.5.0 (2024-06-18) (1), 0.9.12 (2025-12-23) (1), 1.27.0 (2026-08-10) (1), 0.1.2 (2026-09-07) (1), 0.3.0 (2026-10-20) (1), 0.1.1 (2026-09-14) (1), 0.4.0 (2026-09-23) (1), 0.7.0 (2026-10-03) (1), 0.15.0 (2026-10-27) (1) |
-| [`unreleased-changes`](#unreleased-changes) | The default branch has commits since the latest release on PyPI. | 45/54 yes |
+| [`latest-release`](#latest-release) | The latest release on PyPI, with its date. | no (5), 0.1.0 (2026-10-21) (2), 2.20.0 (2026-11-06) (1), 1.6.0 (2026-10-09) (1), 0.1.0 (2026-08-05) (1), 0.14.0 (2026-10-29) (1), 1.5.0 (2026-09-29) (1), 1.12.1 (2026-09-28) (1), 0.7.0 (2026-09-21) (1), 1.10.0 (2026-08-24) (1), 2.6.0 (2026-11-05) (1), 0.2.1 (2024-01-16) (1), 0.7.1 (2026-11-07) (1), 0.0.48 (2026-07-10) (1), 0.2.0 (2024-09-26) (1), 0.3.0 (2024-12-30) (1), 2024.11.5 (2024-11-05) (1), 0.1.1 (2026-01-27) (1), 0.18.1 (2026-06-29) (1), 1.1.0 (2025-02-12) (1), 0.28.0 (2026-11-06) (1), 0.9.0 (2026-09-17) (1), 0.25.0 (2026-11-06) (1), 0.6.0 (2025-02-14) (1), 0.2.2 (2026-11-05) (1), 0.37.0 (2026-11-06) (1), 0.11.0 (2026-07-23) (1), 2.4.1 (2025-03-24) (1), 0.31.0 (2026-10-16) (1), 2.9.0 (2026-08-12) (1), 2.18.1 (2026-07-08) (1), 0.18.1 (2026-01-28) (1), 1.14.49 (2026-11-13) (1), 0.3.0 (2025-06-06) (1), 0.8.1 (2019-04-05) (1), 0.6.1 (2025-10-31) (1), 0.6.0 (2025-10-24) (1), 0.5.0 (2025-10-24) (1), 0.7.1 (2025-10-06) (1), 0.5.1 (2026-03-19) (1), 1.5.0 (2026-11-04) (1), 0.18.0 (2024-11-08) (1), 0.3.2 (2023-03-28) (1), 0.2.0 (2024-07-15) (1), 0.10.0 (2024-11-07) (1), 0.5.0 (2024-06-18) (1), 0.9.12 (2025-12-23) (1), 1.27.0 (2026-08-10) (1), 0.1.2 (2026-09-07) (1), 0.3.0 (2026-10-20) (1), 0.1.1 (2026-09-14) (1), 0.4.0 (2026-09-23) (1), 0.7.0 (2026-10-03) (1), 0.15.0 (2026-10-27) (1) |
+| [`unreleased-changes`](#unreleased-changes) | The default branch has commits since the latest release on PyPI. | 49/54 yes |
 | [`trusted-publishing`](#trusted-publishing) | Releases are published to PyPI from GitHub Actions through trusted publishing, in a job with a GitHub environment. | 37/59 passing |
 | [`publish-on-tag`](#publish-on-tag) | Publishing is triggered by pushing a tag, not by creating a GitHub release. | 48/59 passing |
-| [`separate-build-job`](#separate-build-job) | The publish workflow builds distributions in a separate job from the one that publishes them. | 22/59 passing |
+| [`separate-build-job`](#separate-build-job) | The publish workflow builds distributions in a separate job from the one that publishes them. | 23/59 passing |
 | [`bump-my-version`](#bump-my-version) | bump-my-version is configured, in pyproject.toml or .bumpversion.toml. | 48/61 passing |
 
 | Project | [latest-release](#latest-release) | [unreleased-changes](#unreleased-changes) | [trusted-publishing](#trusted-publishing) | [publish-on-tag](#publish-on-tag) | [separate-build-job](#separate-build-job) | [bump-my-version](#bump-my-version) |
@@ -2157,12 +2156,12 @@ bump-my-version replaces (unreleased) in the changelog with the release date.
 | [scrapy/scrapy](https://github.com/scrapy/scrapy) | 2.20.0 (2026-11-06) | yes | ✅ | ✅ | ✅ | ✅ |
 | [scrapy/cssselect](https://github.com/scrapy/cssselect) | 1.6.0 (2026-10-09) | yes | ✅ | ✅ | ✅ | ✅ |
 | [scrapy/formerly](https://github.com/scrapy/formerly) | 0.1.0 (2026-08-05) | yes | ✅ | ✅ | ✅ | ✅ |
-| [scrapy/itemadapter](https://github.com/scrapy/itemadapter) | 0.14.0 (2026-10-29) | yes | ✅ | ✅ | [❌](#separate-build-job) | ✅ |
+| [scrapy/itemadapter](https://github.com/scrapy/itemadapter) | 0.14.0 (2026-10-29) | yes | ✅ | ✅ | ✅ | ✅ |
 | [scrapy/itemloaders](https://github.com/scrapy/itemloaders) | 1.5.0 (2026-09-29) | yes | ✅ | [❌](#publish-on-tag) | [❌](#separate-build-job) | ✅ |
 | [scrapy/parsel](https://github.com/scrapy/parsel) | 1.12.1 (2026-09-28) | yes | ✅ | ✅ | ✅ | ✅ |
 | [scrapy/protego](https://github.com/scrapy/protego) | 0.7.0 (2026-09-21) | yes | ✅ | ✅ | ✅ | ✅ |
 | [scrapy/queuelib](https://github.com/scrapy/queuelib) | 1.10.0 (2026-08-24) | yes | ✅ | ✅ | ✅ | ✅ |
-| [scrapy/w3lib](https://github.com/scrapy/w3lib) | 2.6.0 (2026-11-05) | no | ✅ | ✅ | ✅ | ✅ |
+| [scrapy/w3lib](https://github.com/scrapy/w3lib) | 2.6.0 (2026-11-05) | yes | ✅ | ✅ | ✅ | ✅ |
 | [scrapy/xtractmime](https://github.com/scrapy/xtractmime) | 0.2.1 (2024-01-16) | yes | ✅ | ✅ | ✅ | ✅ |
 | **Scrapy plugins** | | | | | | |
 | [scrapy-plugins/scrapy-download-handlers-incubator](https://github.com/scrapy-plugins/scrapy-download-handlers-incubator) | 0.7.1 (2026-11-07) | yes | ✅ | ✅ | ✅ | ✅ |
@@ -2184,9 +2183,9 @@ bump-my-version replaces (unreleased) in the changelog with the release date.
 | **scrapy-poet and its deps** | | | | | | |
 | [scrapinghub/scrapy-poet](https://github.com/scrapinghub/scrapy-poet) | 0.28.0 (2026-11-06) | no | ✅ | ✅ | [❌](#separate-build-job) | ✅ |
 | [scrapinghub/andi](https://github.com/scrapinghub/andi) | 0.9.0 (2026-09-17) | yes | ✅ | ✅ | ✅ | ✅ |
-| [scrapinghub/web-poet](https://github.com/scrapinghub/web-poet) | 0.25.0 (2026-11-06) | no | ✅ | ✅ | [❌](#separate-build-job) | ✅ |
+| [scrapinghub/web-poet](https://github.com/scrapinghub/web-poet) | 0.25.0 (2026-11-06) | yes | ✅ | ✅ | [❌](#separate-build-job) | ✅ |
 | [zytedata/url-matcher](https://github.com/zytedata/url-matcher) | 0.6.0 (2025-02-14) | yes | ✅ | ✅ | ✅ | ✅ |
-| [scrapy/frostwork](https://github.com/scrapy/frostwork) | 0.2.2 (2026-11-05) | no | ✅ | ✅ | ✅ | ✅ |
+| [scrapy/frostwork](https://github.com/scrapy/frostwork) | 0.2.2 (2026-11-05) | yes | ✅ | ✅ | ✅ | ✅ |
 | **Zyte API** | | | | | | |
 | [scrapy-plugins/scrapy-zyte-api](https://github.com/scrapy-plugins/scrapy-zyte-api) | 0.37.0 (2026-11-06) | no | ✅ | ✅ | [❌](#separate-build-job) | ✅ |
 | [zytedata/python-zyte-api](https://github.com/zytedata/python-zyte-api) | 0.11.0 (2026-07-23) | yes | ✅ | ✅ | [❌](#separate-build-job) | ✅ |
@@ -2196,7 +2195,7 @@ bump-my-version replaces (unreleased) in the changelog with the release date.
 | [scrapinghub/python-scrapinghub](https://github.com/scrapinghub/python-scrapinghub) | 2.9.0 (2026-08-12) | yes | ✅ | ✅ | ✅ | ✅ |
 | [scrapinghub/shub](https://github.com/scrapinghub/shub) | 2.18.1 (2026-07-08) | yes | [❌](#trusted-publishing) | ✅ | [❌](#separate-build-job) | ✅ |
 | [scrapinghub/scrapinghub-entrypoint-scrapy](https://github.com/scrapinghub/scrapinghub-entrypoint-scrapy) | 0.18.1 (2026-01-28) | yes | [❌](#trusted-publishing) | ✅ | [❌](#separate-build-job) | ✅ |
-| [scrapinghub/shub-workflow](https://github.com/scrapinghub/shub-workflow) | 1.14.48.1 (2026-11-06) | no | [❌](#trusted-publishing) | [❌](#publish-on-tag) | [❌](#separate-build-job) | [❌](#bump-my-version) |
+| [scrapinghub/shub-workflow](https://github.com/scrapinghub/shub-workflow) | 1.14.49 (2026-11-13) | yes | [❌](#trusted-publishing) | [❌](#publish-on-tag) | [❌](#separate-build-job) | [❌](#bump-my-version) |
 | [scrapinghub/scrapy-frontera](https://github.com/scrapinghub/scrapy-frontera) | 0.3.0 (2025-06-06) | yes | [❌](#trusted-publishing) | ✅ | [❌](#separate-build-job) | ✅ |
 | [scrapinghub/frontera](https://github.com/scrapinghub/frontera) | 0.8.1 (2019-04-05) | yes | [❌](#trusted-publishing) | ✅ | [❌](#separate-build-job) | [❌](#bump-my-version) |
 | [scrapinghub/hcf-backend](https://github.com/scrapinghub/hcf-backend) | 0.6.1 (2025-10-31) | no | [❌](#trusted-publishing) | ✅ | [❌](#separate-build-job) | ✅ |
@@ -2295,7 +2294,6 @@ Publishing is triggered by pushing a tag, not by creating a GitHub release.
 
 The publish workflow builds distributions in a separate job from the one that publishes them.
 
-- ❌ [scrapy/itemadapter](https://github.com/scrapy/itemadapter): .github/workflows/publish.yml: job 'publish' builds and publishes
 - ❌ [scrapy/itemloaders](https://github.com/scrapy/itemloaders): .github/workflows/publish.yml: job 'publish' builds and publishes
 - ❌ [scrapy-plugins/scrapy-playwright](https://github.com/scrapy-plugins/scrapy-playwright): .github/workflows/publish.yml: job 'publish' builds and publishes
 - ❌ [scrapy-plugins/scrapy-spider-metadata](https://github.com/scrapy-plugins/scrapy-spider-metadata): .github/workflows/publish.yml: job 'deploy' builds and publishes
