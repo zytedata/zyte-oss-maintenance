@@ -6,7 +6,7 @@ import pytest
 from packaging.version import Version
 
 from oss_maint import github, pypi, pythons
-from oss_maint.checks import docs
+from oss_maint.checks import docs, testing
 
 
 def _release(version: str, uploaded: datetime | int) -> pypi.Release:
@@ -56,6 +56,9 @@ def fake_python_cycles(monkeypatch: pytest.MonkeyPatch) -> None:
         lambda: pythons.PyPyVersions(supported=["3.10", "3.11"], eol=["3.9"]),
     )
     monkeypatch.setattr(docs, "latest_sphinx_scrapy", lambda: "0.13.0")
+    monkeypatch.setattr(
+        testing, "scrapy_dependencies", lambda: frozenset({"itemadapter", "w3lib"})
+    )
     monkeypatch.setattr(pypi, "releases", RELEASES.get)
     monkeypatch.setattr(github, "public_members", PUBLIC_MEMBERS.__getitem__)
     monkeypatch.setattr(github, "has_wiki", frozenset().__contains__)

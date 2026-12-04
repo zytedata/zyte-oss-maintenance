@@ -8,6 +8,7 @@ import pytest
 
 from oss_maint import github, pythons
 from oss_maint.checks import GROUPS, select_groups
+from oss_maint.checks.testing import SCRAPY_PYPI_URL, scrapy_dependencies
 from oss_maint.core import PYPY_CLASSIFIER, Fact, Repo, Result, Status, tally
 
 if TYPE_CHECKING:
@@ -1512,6 +1513,15 @@ SCRAPY_PROJECT = "[project]\ndependencies = ['scrapy>=2.13']\n"
         (
             {
                 "pyproject.toml": (
+                    "[project]\nname = 'itemadapter'\n"
+                    "[project.optional-dependencies]\nscrapy = ['scrapy>=2.7']\n"
+                )
+            },
+            Result(Status.NA, "Scrapy depends on it."),
+        ),
+        (
+            {
+                "pyproject.toml": (
                     "[project]\n[project.optional-dependencies]\nx = ['Scrapy']\n"
                 ),
                 ".github/workflows/ci.yml": (
@@ -1566,6 +1576,17 @@ def test_scrapy_master(
     make_repo: MakeRepo, files: dict[str, str], result: Result
 ) -> None:
     assert run("scrapy-master", make_repo(files)) == result
+
+
+def test_scrapy_dependencies(monkeypatch: pytest.MonkeyPatch) -> None:
+    requires_dist = [
+        "Twisted>=23.10.0",
+        'typing-extensions>=4.13.0; python_version < "3.13"',
+        'boto3>=1.35.2; extra == "s3"',
+    ]
+    pypi_data = {SCRAPY_PYPI_URL: {"info": {"requires_dist": requires_dist}}}
+    monkeypatch.setattr(pythons, "_get_json", pypi_data.__getitem__)
+    assert scrapy_dependencies.__wrapped__() == {"twisted", "typing-extensions"}
 
 
 def test_docs_stable_links(make_repo: MakeRepo) -> None:

@@ -2,11 +2,13 @@ from __future__ import annotations
 
 import configparser
 import re
+from functools import cache
 from typing import Any
 
 from packaging.requirements import Requirement
 from packaging.utils import canonicalize_name
 
+from oss_maint import pythons
 from oss_maint.core import Group, Repo, Result, Status, failed, not_applicable, passed
 
 group = Group("tests", "Tests and coverage", frozenset({"python"}))
@@ -221,6 +223,21 @@ SCRAPY_MASTER_RE = re.compile(
 )
 # Scrapy in the install_requires of setup.py.
 SETUP_PY_SCRAPY_RE = re.compile(r"[\"'][Ss]crapy\s*[\[<>=~!;\"']")
+SCRAPY_PYPI_URL = "https://pypi.org/pypi/scrapy/json"
+
+
+@cache
+def scrapy_dependencies() -> frozenset[str]:
+    """Canonical names of the runtime dependencies of the latest Scrapy
+    release."""
+    requirements = map(
+        Requirement, pythons._get_json(SCRAPY_PYPI_URL)["info"]["requires_dist"]
+    )
+    return frozenset(
+        canonicalize_name(r.name)
+        for r in requirements
+        if "extra" not in str(r.marker or "")
+    )
 
 
 def _depends_on_scrapy(repo: Repo) -> bool:
@@ -239,6 +256,8 @@ def _depends_on_scrapy(repo: Repo) -> bool:
 
 @group.check("CI tests against Scrapy installed from its master branch.")
 def scrapy_master(repo: Repo) -> Result:
+    if repo.dist_name and canonicalize_name(repo.dist_name) in scrapy_dependencies():
+        return not_applicable("Scrapy depends on it.")
     if not _depends_on_scrapy(repo):
         return not_applicable("Does not depend on Scrapy.")
     if any(SCRAPY_MASTER_RE.search(s) for s in repo.workflow_strings):
