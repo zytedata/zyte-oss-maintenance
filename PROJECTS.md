@@ -1,6 +1,6 @@
 # Maintenance report by project
 
-Generated on 2026-12-07 with `oss-maint report`. Do not edit by hand. Lists failing checks and notes for each project; see [REPORT.md](REPORT.md) for all results.
+Generated on 2026-12-14 with `oss-maint report`. Do not edit by hand. Lists failing checks and notes for each project; see [REPORT.md](REPORT.md) for all results.
 
 ## Scrapy and its deps
 
@@ -296,7 +296,7 @@ supports-pypy: no · license: BSD-3-Clause · mypy: yes · pyrefly: no · pylint
 
 ### scrapy-plugins/scrapy-playwright
 
-[Repository](https://github.com/scrapy-plugins/scrapy-playwright) · commit [`f3fdcb7`](https://github.com/scrapy-plugins/scrapy-playwright/commit/f3fdcb7160a5e373c74ebcdcead65bb6f3e24291) · 18/48 checks passing
+[Repository](https://github.com/scrapy-plugins/scrapy-playwright) · commit [`dd0fd45`](https://github.com/scrapy-plugins/scrapy-playwright/commit/dd0fd4596ef2fe84bb916438d0059485455b2ec0) · 18/48 checks passing
 
 supports-pypy: no · license: BSD-3-Clause · mypy: yes · pyrefly: no · pylint: yes · has-sphinx-docs: yes · latest-release: 0.0.48 (2026-07-10) · unreleased-changes: yes
 
@@ -555,7 +555,7 @@ supports-pypy: no · license: BSD-3-Clause · mypy: yes · pyrefly: no · pylint
 
 **Linting**
 
-- ❌ [`pre-commit-updates`](REPORT.md#pre-commit-updates): outdated: ruff v0.12.5 (0.15.16 or later expected)
+- ❌ [`pre-commit-updates`](REPORT.md#pre-commit-updates): outdated: ruff v0.12.5 (0.15.17 or later expected)
 - ❌ [`actionlint`](REPORT.md#actionlint): missing pre-commit hooks: actionlint
 - ❌ [`zizmor`](REPORT.md#zizmor): missing pre-commit hooks: zizmor
 - ❌ [`workflow-concurrency`](REPORT.md#workflow-concurrency): no cancel-in-progress: .github/workflows/main.yml
@@ -614,7 +614,7 @@ supports-pypy: no · license: Apache Software License · mypy: no · pyrefly: no
 **Linting**
 
 - ❌ [`pre-commit-tox`](REPORT.md#pre-commit-tox): no tox environment runs pre-commit run --all-files
-- ❌ [`pre-commit-updates`](REPORT.md#pre-commit-updates): outdated: ruff v0.8.4 (0.15.16 or later expected)
+- ❌ [`pre-commit-updates`](REPORT.md#pre-commit-updates): outdated: ruff v0.8.4 (0.15.17 or later expected)
 - ❌ [`actionlint`](REPORT.md#actionlint): missing pre-commit hooks: actionlint
 - ❌ [`zizmor`](REPORT.md#zizmor): missing pre-commit hooks: zizmor
 - ❌ [`workflow-concurrency`](REPORT.md#workflow-concurrency): no cancel-in-progress: .github/workflows/tests.yml
@@ -930,7 +930,7 @@ supports-pypy: no · license: BSD License · mypy: no · pyrefly: no · pylint: 
 **Linting**
 
 - ❌ [`pre-commit-hooks`](REPORT.md#pre-commit-hooks): https://github.com/pre-commit/pre-commit-hooks is not used
-- ❌ [`pre-commit-updates`](REPORT.md#pre-commit-updates): outdated: ruff v0.9.3 (0.15.16 or later expected)
+- ❌ [`pre-commit-updates`](REPORT.md#pre-commit-updates): outdated: ruff v0.9.3 (0.15.17 or later expected)
 - ❌ [`actionlint`](REPORT.md#actionlint): missing pre-commit hooks: actionlint
 - ❌ [`zizmor`](REPORT.md#zizmor): missing pre-commit hooks: zizmor
 - ❌ [`workflow-concurrency`](REPORT.md#workflow-concurrency): no cancel-in-progress: .github/workflows/test.yml
@@ -970,7 +970,7 @@ supports-pypy: no · license: BSD-3-Clause · mypy: yes · pyrefly: no · pylint
 
 **Linting**
 
-- ❌ [`pre-commit-updates`](REPORT.md#pre-commit-updates): outdated: ruff v0.15.6 (0.15.16 or later expected)
+- ❌ [`pre-commit-updates`](REPORT.md#pre-commit-updates): outdated: ruff v0.15.6 (0.15.17 or later expected)
 - ❌ [`zizmor`](REPORT.md#zizmor): missing pre-commit hooks: zizmor
 - ❌ [`workflow-concurrency`](REPORT.md#workflow-concurrency): no cancel-in-progress: .github/workflows/scrapy-unreleased.yml, .github/workflows/test.yml
 
@@ -1330,9 +1330,9 @@ supports-pypy: yes · license: BSD License · mypy: no · pyrefly: no · pylint:
 
 ### scrapinghub/shub
 
-[Repository](https://github.com/scrapinghub/shub) · commit [`83e2722`](https://github.com/scrapinghub/shub/commit/83e272227385b9b4c97f7985ebe9ef00c049ffe2) · 24/47 checks passing
+[Repository](https://github.com/scrapinghub/shub) · commit [`277b1ef`](https://github.com/scrapinghub/shub/commit/277b1ef93391f300219c844542c47863e22e472e) · 24/47 checks passing
 
-supports-pypy: no · license: BSD-3-Clause · mypy: no · pyrefly: no · pylint: no · has-sphinx-docs: yes · latest-release: 2.18.1 (2026-07-08) · unreleased-changes: yes
+supports-pypy: no · license: BSD-3-Clause · mypy: no · pyrefly: no · pylint: no · has-sphinx-docs: yes · latest-release: 2.19.1 (2026-12-12) · unreleased-changes: no
 
 **Python versions**
 
@@ -1438,7 +1438,7 @@ supports-pypy: no · license: BSD License · mypy: no · pyrefly: no · pylint: 
 
 ### scrapinghub/shub-workflow
 
-[Repository](https://github.com/scrapinghub/shub-workflow) · commit [`f17f08c`](https://github.com/scrapinghub/shub-workflow/commit/f17f08c353d7a9a8413d02cb8784ea56f9ad00a4) · 3/28 checks passing
+[Repository](https://github.com/scrapinghub/shub-workflow) · commit [`4a2355f`](https://github.com/scrapinghub/shub-workflow/commit/4a2355f1105342bfddc1b2ca7b4a487da1853dd8) · 3/28 checks passing
 
 supports-pypy: no · license: Apache Software License · mypy: no · pyrefly: no · pylint: no · has-sphinx-docs: no · latest-release: 1.14.51.2 (2026-11-25) · unreleased-changes: yes
 
@@ -1528,7 +1528,7 @@ supports-pypy: no · license: BSD License · mypy: no · pyrefly: no · pylint: 
 
 - ❌ [`pre-commit-tox`](REPORT.md#pre-commit-tox): no tox environment runs pre-commit run --all-files
 - ❌ [`pre-commit-hooks`](REPORT.md#pre-commit-hooks): https://github.com/pre-commit/pre-commit-hooks is not used
-- ❌ [`pre-commit-updates`](REPORT.md#pre-commit-updates): outdated: ruff v0.9.4 (0.15.16 or later expected)
+- ❌ [`pre-commit-updates`](REPORT.md#pre-commit-updates): outdated: ruff v0.9.4 (0.15.17 or later expected)
 - ❌ [`actionlint`](REPORT.md#actionlint): missing pre-commit hooks: actionlint
 - ❌ [`zizmor`](REPORT.md#zizmor): missing pre-commit hooks: zizmor
 - ❌ [`workflow-concurrency`](REPORT.md#workflow-concurrency): no cancel-in-progress: .github/workflows/tests.yml
@@ -1633,7 +1633,7 @@ supports-pypy: no · license: BSD License · mypy: no · pyrefly: no · pylint: 
 
 - ❌ [`ruff-rules`](REPORT.md#ruff-rules): only the default rules are enabled
 - ❌ [`pre-commit-tox`](REPORT.md#pre-commit-tox): no tox environment runs pre-commit run --all-files
-- ❌ [`pre-commit-updates`](REPORT.md#pre-commit-updates): outdated: ruff v0.11.12 (0.15.16 or later expected)
+- ❌ [`pre-commit-updates`](REPORT.md#pre-commit-updates): outdated: ruff v0.11.12 (0.15.17 or later expected)
 - ❌ [`actionlint`](REPORT.md#actionlint): missing pre-commit hooks: actionlint
 - ❌ [`zizmor`](REPORT.md#zizmor): missing pre-commit hooks: zizmor
 - ❌ [`workflow-concurrency`](REPORT.md#workflow-concurrency): no cancel-in-progress: .github/workflows/test.yml
@@ -1787,7 +1787,7 @@ supports-pypy: no · license: BSD-3-Clause · mypy: yes · pyrefly: no · pylint
 
 **Linting**
 
-- ❌ [`pre-commit-updates`](REPORT.md#pre-commit-updates): outdated: ruff v0.13.2 (0.15.16 or later expected)
+- ❌ [`pre-commit-updates`](REPORT.md#pre-commit-updates): outdated: ruff v0.13.2 (0.15.17 or later expected)
 - ❌ [`actionlint`](REPORT.md#actionlint): missing pre-commit hooks: actionlint
 - ❌ [`workflow-concurrency`](REPORT.md#workflow-concurrency): no cancel-in-progress: .github/workflows/main.yml
 - ❌ [`workflow-push-branches`](REPORT.md#workflow-push-branches): runs on pushes to any branch: .github/workflows/main.yml
@@ -1804,7 +1804,7 @@ supports-pypy: no · license: BSD-3-Clause · mypy: yes · pyrefly: no · pylint
 
 ### scrapinghub/dateparser
 
-[Repository](https://github.com/scrapinghub/dateparser) · commit [`51405bf`](https://github.com/scrapinghub/dateparser/commit/51405bfb5f453ff570add0245c131ae5f162682b) · 37/49 checks passing
+[Repository](https://github.com/scrapinghub/dateparser) · commit [`d143c87`](https://github.com/scrapinghub/dateparser/commit/d143c870725da7f8fed382cd180c18fa00a0b61b) · 37/49 checks passing
 
 supports-pypy: no · license: BSD-3-Clause · mypy: yes · pyrefly: no · pylint: no · has-sphinx-docs: yes · latest-release: 1.5.1 (2026-11-17) · unreleased-changes: yes
 
@@ -2502,7 +2502,7 @@ supports-pypy: no · license: BSD-3-Clause · mypy: yes · pyrefly: no · pylint
 **Linting**
 
 - ❌ [`pre-commit-tox`](REPORT.md#pre-commit-tox): no tox environment runs pre-commit run --all-files
-- ❌ [`pre-commit-updates`](REPORT.md#pre-commit-updates): outdated: ruff v0.11.13 (0.15.16 or later expected)
+- ❌ [`pre-commit-updates`](REPORT.md#pre-commit-updates): outdated: ruff v0.11.13 (0.15.17 or later expected)
 
 **Documentation**
 
@@ -2531,7 +2531,7 @@ has-sphinx-docs: no
 
 ### zytedata/zyte-oss-maintenance
 
-[Repository](https://github.com/zytedata/zyte-oss-maintenance) · commit [`1632272`](https://github.com/zytedata/zyte-oss-maintenance/commit/1632272aa918b3ad00484fdb2bd0583ca49effdf) · 17/24 checks passing
+[Repository](https://github.com/zytedata/zyte-oss-maintenance) · commit [`e4b9d46`](https://github.com/zytedata/zyte-oss-maintenance/commit/e4b9d460ae3f99278c58c8e61227ce1684165bbd) · 17/24 checks passing
 
 supports-pypy: no · license: Apache-2.0 · mypy: no · pyrefly: yes · pylint: no · has-sphinx-docs: no
 
