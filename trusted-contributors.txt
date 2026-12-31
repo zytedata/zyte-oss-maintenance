@@ -1,0 +1,19 @@
+# GitHub usernames that the scrapy/unattended-pr-guard action must never check,
+# shared by all our repositories.
+adnan-awan
+akhterwahab
+alexldide
+ankitjavalkar
+DiogoCastro
+emarondan
+gutsytechster
+haideriqbal1
+hammadqureshi-web
+hassaan-naushahi
+hygorcluz
+imhamzaa
+marinaspadetto-z
+NiltonGMJunior
+Nykakin
+rahulpatel135
+serhii73

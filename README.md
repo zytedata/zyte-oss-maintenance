@@ -15,6 +15,9 @@ publishing to PyPI through trusted publishing.
   and an explanation of every failure.
 - [`PROJECTS.md`](PROJECTS.md): the same results by project, listing only
   what fails (and notes worth reading) in each.
+- [`trusted-contributors.txt`](trusted-contributors.txt): the GitHub usernames
+  that the [unattended-pr-guard](https://github.com/scrapy/unattended-pr-guard)
+  action must never check, shared by all our repositories.
 
 ## Usage
 
